@@ -27,10 +27,10 @@ export default function Home() {
       <footer className="border-t border-black/5 py-8 text-center text-sm text-neutral-500 dark:border-white/5 dark:text-neutral-500">
         Dibuat oleh Rizki Krisna Santika, TJKT SMK PGRI Subang
       </footer>
-      <Script
+      /*<Script
         src="https://cdn.jsdelivr.net/npm/@webiko/cursor/src/webiko-engine.js"
         strategy="afterInteractive"
-      />
+      />*/
     </main>
   );
 }
