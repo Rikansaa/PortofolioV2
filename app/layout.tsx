@@ -39,6 +39,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <GridBackground />
           {children}
         </ThemeProvider>
+        <script src="https://cdn.jsdelivr.net/npm/@webiko/cursor/src/webiko-engine.js"></script>
       </body>
     </html>
   );
