@@ -1,3 +1,6 @@
+
+import Script from "next/script";
+
 import Navbar from "@/components/navbar";
 import HeroSection from "@/components/hero-section";
 import SplineRobot from "@/components/spline-robot";
@@ -24,6 +27,10 @@ export default function Home() {
       <footer className="border-t border-black/5 py-8 text-center text-sm text-neutral-500 dark:border-white/5 dark:text-neutral-500">
         Dibuat oleh Rizki Krisna Santika, TJKT SMK PGRI Subang
       </footer>
+      <Script
+        src="https://cdn.jsdelivr.net/npm/@webiko/cursor/src/webiko-engine.js"
+        strategy="afterInteractive"
+      />
     </main>
   );
 }
