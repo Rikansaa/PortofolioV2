@@ -1,6 +1,4 @@
 
-import Script from "next/script";
-
 import Navbar from "@/components/navbar";
 import HeroSection from "@/components/hero-section";
 import SplineRobot from "@/components/spline-robot";
@@ -11,10 +9,12 @@ import TimelineSection from "@/components/timeline-section";
 import MusicSection from "@/components/music-section";
 import SkillsSection from "@/components/skills-section";
 import ContactSection from "@/components/contact-section";
+import SwarmRebuildIntro from "@/components/swarm-rebuild-intro";
 
 export default function Home() {
   return (
     <main className="relative">
+      <SwarmRebuildIntro />
       <SplineMouseFollow />
       <Navbar />
       <HeroSection robotSlot={<SplineRobot />} />
@@ -24,13 +24,10 @@ export default function Home() {
       <MusicSection />
       <SkillsSection />
       <ContactSection />
+
       <footer className="border-t border-black/5 py-8 text-center text-sm text-neutral-500 dark:border-white/5 dark:text-neutral-500">
         Dibuat oleh Rizki Krisna Santika, TJKT SMK PGRI Subang
       </footer>
-      /*<Script
-        src="https://cdn.jsdelivr.net/npm/@webiko/cursor/src/webiko-engine.js"
-        strategy="afterInteractive"
-      />*/
     </main>
   );
 }
