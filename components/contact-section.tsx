@@ -11,8 +11,8 @@ const contactMethods = [
   },
   {
     label: "Email",
-    value: "tururizki20@gmail.com",
-    href: "mailto:tururizki20@gmail.com",
+    value: "rizkikrisnasantika@yahoo.com",
+    href: "mailto:rizkikrisnasantika@yahoo.com",
     icon: "mail"
   },
   {
