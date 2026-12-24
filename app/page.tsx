@@ -14,7 +14,6 @@ import SwarmRebuildIntro from "@/components/swarm-rebuild-intro";
 export default function Home() {
   return (
     <main className="relative">
-      <SwarmRebuildIntro />
       <SplineMouseFollow />
       <Navbar />
       <HeroSection robotSlot={<SplineRobot />} />
